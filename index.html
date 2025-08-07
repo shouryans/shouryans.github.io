@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shouryans - Naming Ceremony</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg1: #0f2027;
+      --bg2: #203a43;
+      --bg3: #2c5364;
+      --accent: #facc15;
+      --text: #f1f5f9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(-45deg, var(--bg1), var(--bg2), var(--bg3));
+      background-size: 400% 400%;
+      animation: gradientMove 15s ease infinite;
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .logo {
+      font-family: 'Pacifico', cursive;
+      font-size: 64px;
+      color: var(--accent);
+      letter-spacing: 5px;
+      text-shadow: 0 0 15px #00000090;
+      animation: glow 2.5s ease-in-out infinite alternate;
+    }
+
+    .logo span.sun {
+      font-size: 72px;
+      display: inline-block;
+      transform: rotate(12deg);
+    }
+
+    .welcome {
+      font-size: 22px;
+      margin-top: 16px;
+      color: #e2e8f0;
+      animation: slideUp 2s ease;
+    }
+
+    .content {
+      padding: 60px 20px 40px;
+      max-width: 850px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .content h2 {
+      font-size: 28px;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .content p {
+      font-size: 17px;
+      color: #cbd5e1;
+      line-height: 1.7;
+    }
+
+    footer {
+      background-color: #0c0c0c;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #facc15; }
+      to { text-shadow: 0 0 25px #facc15, 0 0 50px #facc15; }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes slideUp {
+      0% { transform: translateY(30px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      .logo {
+        font-size: 44px;
+      }
+      .logo span.sun {
+        font-size: 52px;
+      }
+      .welcome {
+        font-size: 18px;
+      }
+      .content h2 {
+        font-size: 22px;
+      }
+      .content p {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="logo">Sh<span class="sun">🌻</span>uryans</div>
+    <div class="welcome">Welcome to the 3rd Year Naming Ceremony ✨</div>
+  </div>
+
+  <div class="content">
+    <h2>Celebrating Unity, Strength & Vibes</h2>
+    <p>
+      This day marks more than a name — it’s the spirit of friendship, ambition, and unforgettable memories.<br><br>
+      Here's to us, the unstoppable <strong>Shouryans</strong>!
+    </p>
+  </div>
+
+  <footer>
+    Designed with ❤️ by juniors
+  </footer>
+
+</body>
+  </html>
+  
